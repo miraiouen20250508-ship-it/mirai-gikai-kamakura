@@ -1,0 +1,3649 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "鎌倉市議会の令和8年は、1月・8月の臨時会2回と、2月・6月・9月・12月の定例会4回の計6会期が開催済みです。次回定例会は開催予定としてのみ触れています。\n2月定例会では令和8年度当初予算（一般会計860億2,440万円、前年度比+6.2%）が賛成多数で可決され、代表質問7名・総括質問1名・一般質問1名が行われました。インボイス制度廃止を求める意見書は否決、鎌倉文学館・旧前田邸の日本遺産化を求める請願は不採択でした。6月定例会は議長辞職勧告動議の可決などをめぐり会期が27日間延長されて44日間となり、7月15〜16日は流会、陳情27件が審議未了で廃案となりました。8月臨時会で議長に日向慎吾議員、副議長に森功一議員が就任しました。\n9月定例会では令和7年度決算7件がすべて認定され（大船駅東口市街地再開発事業特別会計は可否同数で議長裁決）、宿泊税条例と職員等カスタマー・ハラスメント防止条例が新たに制定されました。12月定例会では一般会計補正予算第7号が修正可決され、本庁舎整備基金条例等の改正も可決されました。\n公式一覧掲載は報告・請願・陳情・動議・選挙等を含め計318件です。否決は意見書1件と監査請求動議1件、不採択は請願1件・陳情22件です。賛否の数値は原則公表されておらず総員賛成・賛成多数等の区分のみのため、推測で数値は書いていません（議員別賛否は議会だよりで主な議案のみ公表）。質問は記録できた延べ49名（2月9・6月21・9月19）で、12月定例会の一般質問は公式通告PDFを取得できず質問者・テーマ・人数が未確認のため未収録です。議会だより次号・会議録で補完します。",
+  "sessions": [
+    {
+      "id": "2026-01-extra1",
+      "name": "令和8年1月臨時会",
+      "type": "臨時会",
+      "startDate": "2026-01-13",
+      "endDate": "2026-01-13",
+      "status": "held",
+      "overview": "1月13日に開会し同日閉会。市長提出3件（閉会中継続審査の不動産取得、スポーツ施設建設基金条例改正、令和7年度一般会計補正予算第7号）をいずれも総員賛成で可決。あわせて議案第52号（工事請負契約の変更）の撤回を承認し、議員報酬及び政務活動費に関する調査特別委員会を設置した。一般質問はなし。",
+      "notes": "会期ページ掲載は市長提出3件のみ。議案第52号撤回承認と特別委員会設置は市記者発表・議会だよりで確認して追加した。賛否の数値は公表されておらず、総員賛成等の区分のみ。",
+      "bills": [
+        {
+          "id": "2026-01-extra1-001",
+          "number": "議案第21号",
+          "title": "不動産の取得について",
+          "result": "原案可決（総員賛成）",
+          "summary": "総務常任委員会で閉会中継続審査としていた不動産取得議案。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260113.html"
+        },
+        {
+          "id": "2026-01-extra1-002",
+          "number": "議案第76号",
+          "title": "鎌倉市スポーツ施設建設基金条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市スポーツ施設建設基金条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260113.html"
+        },
+        {
+          "id": "2026-01-extra1-003",
+          "number": "議案第77号",
+          "title": "令和7年度鎌倉市一般会計補正予算（第7号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和7年度鎌倉市一般会計補正予算（第7号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260113.html"
+        },
+        {
+          "id": "2026-01-extra1-004",
+          "number": "議案第52号の撤回について",
+          "title": "議案第52号「工事請負契約の変更について」の撤回について",
+          "result": "承認",
+          "summary": "令和7年12月定例会で閉会中継続審査としていた議案第52号について、市長から撤回したい旨の通知があり、本会議で承認した（かまくら議会だより第272号）。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/272zenmen.pdf"
+        },
+        {
+          "id": "2026-01-extra1-005",
+          "number": "付議事件",
+          "title": "議員報酬及び政務活動費に関する調査特別委員会の設置について",
+          "result": "設置",
+          "summary": "議会からの依頼分として付議事件に追加され、調査特別委員会が設置された（市記者発表2026年1月9日、議会だより第273号）。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/20260109.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.kamakura.kanagawa.jp/gikai/20260113.html",
+        "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/20260109.html",
+        "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/273.pdf"
+      ],
+      "questions": []
+    },
+    {
+      "id": "2026-02-regular1",
+      "name": "令和8年2月定例会",
+      "type": "定例会",
+      "startDate": "2026-02-10",
+      "endDate": "2026-03-23",
+      "status": "held",
+      "overview": "2月10日開会、3月23日閉会。令和8年度当初予算（一般会計860億2,440万円）を一般会計予算等審査特別委員会で審査し賛成多数で可決。代表質問7名・総括質問1名・一般質問1名。議員提出のインボイス制度廃止意見書は否決、鎌倉文学館・旧前田邸の日本遺産化請願は不採択。陳情6件のうち5件は閉会中継続審査。",
+      "notes": "報告第22・23号は会期ページに載らないため市記者発表の提案議案件名一覧で補完。継続審査となった陳情のその後の扱いは全件追跡できていない。賛否数値は原則未公表（総員賛成・賛成多数等の区分のみ）。議員別賛否は議会だより第273号で主な議案のみ公表。",
+      "bills": [
+        {
+          "id": "2026-02-regular1-001",
+          "number": "議案第78号",
+          "title": "令和7年度鎌倉市一般会計補正予算（第8号）に係る専決処分の承認について",
+          "result": "原案承認（総員賛成）",
+          "summary": "令和7年度鎌倉市一般会計補正予算（第8号）に係る専決処分の承認に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-002",
+          "number": "議案第79号",
+          "title": "市道路線の廃止について",
+          "result": "原案可決（総員賛成）",
+          "summary": "市道路線の廃止に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-003",
+          "number": "議案第80号",
+          "title": "市道路線の認定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "市道路線の認定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-004",
+          "number": "議案第81号",
+          "title": "特定事業契約の変更について",
+          "result": "原案可決（総員賛成）",
+          "summary": "特定事業契約の変更に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-005",
+          "number": "議案第82号",
+          "title": "下水道用地の管理に起因する事故による市の義務に属する損害賠償の額の決定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "下水道用地の管理に起因する事故による市の義務に属する損害賠償の額の決定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-006",
+          "number": "議案第83号",
+          "title": "鎌倉市公告式条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市公告式条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-007",
+          "number": "議案第84号",
+          "title": "鎌倉市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-008",
+          "number": "議案第85号",
+          "title": "鎌倉市常勤特別職職員の給与に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市常勤特別職職員の給与に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-009",
+          "number": "議案第86号",
+          "title": "鎌倉市職員の給与に関する条例等の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市職員の給与に関する条例等の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-010",
+          "number": "議案第87号",
+          "title": "鎌倉市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-011",
+          "number": "議案第88号",
+          "title": "鎌倉市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-012",
+          "number": "議案第89号",
+          "title": "鎌倉市下水道条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市下水道条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-013",
+          "number": "議案第90号",
+          "title": "鎌倉市火災予防条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市火災予防条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-014",
+          "number": "議案第91号",
+          "title": "令和7年度鎌倉市一般会計補正予算（第9号）",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和7年度鎌倉市一般会計補正予算（第9号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-015",
+          "number": "議案第92号",
+          "title": "令和7年度鎌倉市一般会計補正予算（第10号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和7年度鎌倉市一般会計補正予算（第10号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-016",
+          "number": "議案第93号",
+          "title": "令和7年度鎌倉都市計画事業大船駅東口市街地再開発事業特別会計補正予算（第1号）",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和7年度鎌倉都市計画事業大船駅東口市街地再開発事業特別会計補正予算（第1号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-017",
+          "number": "議案第94号",
+          "title": "令和7年度鎌倉市国民健康保険事業特別会計補正予算（第3号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和7年度鎌倉市国民健康保険事業特別会計補正予算（第3号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-018",
+          "number": "議案第95号",
+          "title": "令和7年度鎌倉市介護保険事業特別会計補正予算（第1号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和7年度鎌倉市介護保険事業特別会計補正予算（第1号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-019",
+          "number": "議案第96号",
+          "title": "令和7年度鎌倉市介護保険事業特別会計補正予算（第2号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和7年度鎌倉市介護保険事業特別会計補正予算（第2号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-020",
+          "number": "議案第97号",
+          "title": "令和7年度鎌倉市後期高齢者医療事業特別会計補正予算（第2号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和7年度鎌倉市後期高齢者医療事業特別会計補正予算（第2号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-021",
+          "number": "議案第98号",
+          "title": "令和7年度鎌倉市下水道事業会計補正予算（第3号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和7年度鎌倉市下水道事業会計補正予算（第3号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-022",
+          "number": "議案第99号",
+          "title": "令和8年度鎌倉市一般会計予算",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和8年度一般会計当初予算860億2,440万円（前年度比+50億5,050万円、+6.2%）。一般会計と特別会計の総額は1,435億2,391万3千円。一般会計予算等審査特別委員会で審査し、3月23日に賛成多数で可決。",
+          "detailStatus": "pending",
+          "discussion": "各会派の代表質問（7名）と無所属議員の総括質問（1名）が予算議案に対して行われた。議会だより第273号では、庁舎等整備・職員体制・計画の実行などの観点からの質疑や反対表明が紹介されている。賛否の数値は公表されておらず賛成多数の区分のみ。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-023",
+          "number": "議案第100号",
+          "title": "令和8年度鎌倉都市計画事業大船駅東口市街地再開発事業特別会計予算",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和8年度鎌倉都市計画事業大船駅東口市街地再開発事業特別会計予算に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-024",
+          "number": "議案第101号",
+          "title": "令和8年度鎌倉市国民健康保険事業特別会計予算",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和8年度鎌倉市国民健康保険事業特別会計予算に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-025",
+          "number": "議案第102号",
+          "title": "令和8年度鎌倉市公共用地先行取得事業特別会計予算",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和8年度鎌倉市公共用地先行取得事業特別会計予算に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-026",
+          "number": "議案第103号",
+          "title": "令和8年度鎌倉市介護保険事業特別会計予算",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和8年度鎌倉市介護保険事業特別会計予算に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-027",
+          "number": "議案第104号",
+          "title": "令和8年度鎌倉市後期高齢者医療事業特別会計予算",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和8年度鎌倉市後期高齢者医療事業特別会計予算に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-028",
+          "number": "議案第105号",
+          "title": "令和8年度鎌倉市下水道事業会計予算",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和8年度鎌倉市下水道事業会計予算に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-029",
+          "number": "議案第106号",
+          "title": "鎌倉市海岸下水道排水設備の設置及び使用に関する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市海岸下水道排水設備の設置及び使用に関する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-030",
+          "number": "議案第107号",
+          "title": "鎌倉市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市特定乳児等通園支援事業の運営に関する基準を定める条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-031",
+          "number": "議案第108号",
+          "title": "先生の学び応援ファンド活用基金条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "先生の学び応援ファンド活用基金条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-032",
+          "number": "議案第109号",
+          "title": "鎌倉市旅費支給条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市旅費支給条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-033",
+          "number": "議案第110号",
+          "title": "鎌倉市情報公開条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市情報公開条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-034",
+          "number": "議案第111号",
+          "title": "鎌倉市特定教育・保育施設及び特定地域型保育事業の保育料等に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市特定教育・保育施設及び特定地域型保育事業の保育料等に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-035",
+          "number": "議案第112号",
+          "title": "鎌倉市国民健康保険条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市国民健康保険条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-036",
+          "number": "議案第113号",
+          "title": "鎌倉市市費負担教員の任用等に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市市費負担教員の任用等に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-037",
+          "number": "議案第114号",
+          "title": "鎌倉市学校給食費に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市学校給食費に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-038",
+          "number": "議案第115号",
+          "title": "鎌倉市副市長の選任について",
+          "result": "原案同意（賛成多数）",
+          "summary": "鎌倉市副市長の選任に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-039",
+          "number": "議案第116号",
+          "title": "令和7年度鎌倉市一般会計補正予算（第11号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和7年度鎌倉市一般会計補正予算（第11号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-040",
+          "number": "議案第117号",
+          "title": "救急活動に起因する事故による市の義務に属する損害賠償の額の決定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "救急活動に起因する事故による市の義務に属する損害賠償の額の決定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-041",
+          "number": "議案第118号",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "原案同意（総員賛成）",
+          "summary": "人権擁護委員の候補者の推薦に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-042",
+          "number": "議会議案第7号",
+          "title": "外交努力により中東地域の早期事態収拾を求める意見書の提出について",
+          "result": "原案可決（賛成多数）",
+          "summary": "外交努力により中東地域の早期事態収拾を求める意見書の提出に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-043",
+          "number": "議会議案第8号",
+          "title": "鎌倉市議会委員会条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市議会委員会条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-044",
+          "number": "議会議案第9号",
+          "title": "適格請求書等保存方式（インボイス制度)の廃止を求める意見書の提出について",
+          "result": "原案否決（賛成少数）",
+          "summary": "インボイス制度の廃止を求める意見書案。3月23日に賛成少数で否決された。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-045",
+          "number": "議会議案第10号",
+          "title": "カルテ等医療記録の保存期間見直しと保存体制の整備を求める意見書の提出について",
+          "result": "原案可決（賛成多数）",
+          "summary": "カルテ等医療記録の保存期間見直しと保存体制の整備を求める意見書の提出に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-046",
+          "number": "議会議案第11号",
+          "title": "非核三原則を堅持することを求める意見書の提出について",
+          "result": "原案可決（賛成多数）",
+          "summary": "非核三原則を堅持することを求める意見書の提出に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-047",
+          "number": "請願第4号",
+          "title": "鎌倉文学館の建物（日本遺産）に加えて、鎌倉文学館敷地内の旧前田邸と敷地全体を日本遺産にすることを求める請願書",
+          "result": "不採択（賛成少数）",
+          "summary": "鎌倉文学館の建物（日本遺産）に加えて、鎌倉文学館敷地内の旧前田邸と敷地全体を日本遺産にすることを求める請願書に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-048",
+          "number": "陳情第47号",
+          "title": "旧前田邸洋館等に関する陳情",
+          "result": "閉会中継続審査",
+          "summary": "旧前田邸洋館等に関する陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-049",
+          "number": "陳情第48号",
+          "title": "坂ノ下地区の漁業支援施設および漁港建設計画の撤回についての陳情",
+          "result": "閉会中継続審査",
+          "summary": "坂ノ下地区の漁業支援施設および漁港建設計画の撤回についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-050",
+          "number": "陳情第49号",
+          "title": "坂ノ下地区の漁業支援施設建設計画についての陳情",
+          "result": "閉会中継続審査",
+          "summary": "坂ノ下地区の漁業支援施設建設計画についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-051",
+          "number": "陳情第50号",
+          "title": "給食で子どもの成長に必要な栄養と食育を提供することを求める陳情",
+          "result": "閉会中継続審査",
+          "summary": "給食で子どもの成長に必要な栄養と食育を提供することを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-052",
+          "number": "陳情第51号",
+          "title": "公立小学校給食無償化移行による給食の質と量の維持向上を求める陳情",
+          "result": "閉会中継続審査",
+          "summary": "公立小学校給食無償化移行による給食の質と量の維持向上を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-053",
+          "number": "陳情第52号",
+          "title": "鎌倉駅東口に開店したスギ薬局の看板と照明について条例違反か否かを検証するよう求める陳情",
+          "result": "建設常任委員会へ付託（議決不要）",
+          "summary": "鎌倉駅東口に開店したスギ薬局の看板と照明について条例違反か否かを検証するよう求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+        },
+        {
+          "id": "2026-02-regular1-054",
+          "number": "報告第22号",
+          "title": "交通事故に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "交通事故損害賠償95,500円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/2_1_shiryou0.pdf"
+        },
+        {
+          "id": "2026-02-regular1-055",
+          "number": "報告第23号",
+          "title": "道路管理に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "道路管理事故損害賠償1,095円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/2_1_shiryou0.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html",
+        "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/273.pdf",
+        "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/2_1_shiryou0.pdf"
+      ],
+      "questions": [
+        {
+          "member": "細川まなか",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "GIGAスクール構想、ケアラー支援",
+          "questionSummary": "GIGAスクール構想、ケアラー支援について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260203shitumonhyou.pdf",
+          "answerSummary": "議会だより第273号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "森功一",
+          "faction": "自民党・無所属の会",
+          "kind": "代表質問",
+          "topic": "令和8年度予算議案に対する代表質問",
+          "questionSummary": "令和8年度予算議案に対する代表質問について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210daihyoushitumonn.pdf",
+          "answerSummary": "議会だより第273号4〜6面に代表質問の要旨が掲載されている（個別テーマ・答弁の詳細は同号参照）。"
+        },
+        {
+          "member": "中村てつや",
+          "faction": "立憲民主党鎌倉市議会議員団",
+          "kind": "代表質問",
+          "topic": "令和8年度予算議案に対する代表質問",
+          "questionSummary": "令和8年度予算議案に対する代表質問について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210daihyoushitumonn.pdf",
+          "answerSummary": "議会だより第273号4〜6面に代表質問の要旨が掲載されている（個別テーマ・答弁の詳細は同号参照）。"
+        },
+        {
+          "member": "水上武史",
+          "faction": "公明党鎌倉市議会議員団",
+          "kind": "代表質問",
+          "topic": "令和8年度予算議案に対する代表質問",
+          "questionSummary": "令和8年度予算議案に対する代表質問について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210daihyoushitumonn.pdf",
+          "answerSummary": "議会だより第273号4〜6面に代表質問の要旨が掲載されている（個別テーマ・答弁の詳細は同号参照）。"
+        },
+        {
+          "member": "重黒木優平",
+          "faction": "公正と法",
+          "kind": "代表質問",
+          "topic": "令和8年度予算議案に対する代表質問",
+          "questionSummary": "令和8年度予算議案に対する代表質問について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210daihyoushitumonn.pdf",
+          "answerSummary": "議会だより第273号4〜6面に代表質問の要旨が掲載されている（個別テーマ・答弁の詳細は同号参照）。"
+        },
+        {
+          "member": "小野田康成",
+          "faction": "夢みらい鎌倉",
+          "kind": "代表質問",
+          "topic": "令和8年度予算議案に対する代表質問",
+          "questionSummary": "令和8年度予算議案に対する代表質問について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210daihyoushitumonn.pdf",
+          "answerSummary": "議会だより第273号4〜6面に代表質問の要旨が掲載されている（個別テーマ・答弁の詳細は同号参照）。"
+        },
+        {
+          "member": "武野裕子",
+          "faction": "日本共産党鎌倉市議会議員団",
+          "kind": "代表質問",
+          "topic": "令和8年度予算議案に対する代表質問",
+          "questionSummary": "令和8年度予算議案に対する代表質問について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210daihyoushitumonn.pdf",
+          "answerSummary": "議会だより第273号4〜6面に代表質問の要旨が掲載されている（個別テーマ・答弁の詳細は同号参照）。"
+        },
+        {
+          "member": "大石香",
+          "faction": "鎌倉前進の会",
+          "kind": "代表質問",
+          "topic": "令和8年度予算議案に対する代表質問",
+          "questionSummary": "令和8年度予算議案に対する代表質問について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210daihyoushitumonn.pdf",
+          "answerSummary": "議会だより第273号4〜6面に代表質問の要旨が掲載されている（個別テーマ・答弁の詳細は同号参照）。"
+        },
+        {
+          "member": "藤本あさこ",
+          "faction": "無所属",
+          "kind": "総括質問",
+          "topic": "令和8年度予算議案に対する総括質問",
+          "questionSummary": "令和8年度予算議案に対する総括質問について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210soukatushitumon.pdf",
+          "answerSummary": "議会だより第273号に要旨が掲載されている（詳細は同号参照）。"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年6月定例会",
+      "type": "定例会",
+      "startDate": "2026-06-03",
+      "endDate": "2026-07-16",
+      "status": "held",
+      "overview": "6月3日開会。当初6月19日までの会期を27日間延長し7月16日まで44日間。一般質問21名。初日に副議長選挙で日向慎吾議員が第76代副議長に就任。6月4日に中澤克之議長への辞職勧告動議が賛成多数で可決されたが議長は辞職せず、一般質問の進行をめぐり本会議休憩が重なって会期が延長され、7月15〜16日は流会となった。市長提出28件・議員提出3件・動議2件（監査請求動議は否決）は7月15日までに採決。深沢地域整備・新庁舎費用の増加（区画整理約95億円増、新庁舎約140億円から約300億円近く）が全員協議会で報告された。",
+      "notes": "議会だより第274号によれば陳情27件が審議未了で廃案、報告事項5件が未報告となった（継続審査分等を含むとみられ、会期ページの新規陳情19件とは別枠）。陳情の付託先のみ記載のものは本会議採決に至らなかった分を含む。報告第1〜10号は提案議案件名一覧・議事日程で補完。賛否数値は原則未公表で、議員別賛否は議会だより第274号で主な議案のみ公表。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-001",
+          "number": "議案第1号",
+          "title": "鎌倉市市税条例及びアメリカ合衆国軍隊の構成員等が所有する軽自動車等に対する軽自動車税の種別割の特例に関する条例の一部を改正する条例の制定に関する専決処分の承認について",
+          "result": "原案承認（賛成多数）",
+          "summary": "鎌倉市市税条例及びアメリカ合衆国軍隊の構成員等が所有する軽自動車等に対する軽自動車税の種別割の特例に関する条例の一部を改正する条例の制定に関する専決処分の承認に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-002",
+          "number": "議案第2号",
+          "title": "市道路線の廃止について",
+          "result": "原案可決（総員賛成）",
+          "summary": "市道路線の廃止に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-003",
+          "number": "議案第3号",
+          "title": "業務委託契約の変更について",
+          "result": "原案可決（賛成多数）",
+          "summary": "業務委託契約の変更に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-004",
+          "number": "議案第4号",
+          "title": "物件供給契約の締結について",
+          "result": "原案可決（総員賛成）",
+          "summary": "物件供給契約の締結に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-005",
+          "number": "議案第5号",
+          "title": "鎌倉市行政手続条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市行政手続条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-006",
+          "number": "議案第6号",
+          "title": "鎌倉市手数料条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市手数料条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-007",
+          "number": "議案第7号",
+          "title": "鎌倉市特定教育・保育施設及び特定地域型保育事業等の保育料等に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市特定教育・保育施設及び特定地域型保育事業等の保育料等に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-008",
+          "number": "議案第8号",
+          "title": "鎌倉市介護保険条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市介護保険条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-009",
+          "number": "議案第9号",
+          "title": "令和8年度鎌倉市一般会計補正予算（第1号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和8年度鎌倉市一般会計補正予算（第1号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-010",
+          "number": "議案第10号",
+          "title": "令和8年度鎌倉市下水道事業会計補正予算（第1号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和8年度鎌倉市下水道事業会計補正予算（第1号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-011",
+          "number": "議案第11号",
+          "title": "令和8年度鎌倉市一般会計補正予算（第2号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和8年度鎌倉市一般会計補正予算（第2号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-012",
+          "number": "議案第12号",
+          "title": "鎌倉市教育委員会の教育長の任命について",
+          "result": "原案同意（賛成多数）",
+          "summary": "鎌倉市教育委員会の教育長の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-013",
+          "number": "議案第13号",
+          "title": "鎌倉市固定資産評価員の選任について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市固定資産評価員の選任に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-014",
+          "number": "議案第14号",
+          "title": "鎌倉市教育委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市教育委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-015",
+          "number": "議案第15号",
+          "title": "鎌倉市公平委員会の委員の選任について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市公平委員会の委員の選任に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-016",
+          "number": "議案第16号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-017",
+          "number": "議案第17号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-018",
+          "number": "議案第18号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-019",
+          "number": "議案第19号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-020",
+          "number": "議案第20号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-021",
+          "number": "議案第21号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-022",
+          "number": "議案第22号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-023",
+          "number": "議案第23号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-024",
+          "number": "議案第24号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-025",
+          "number": "議案第25号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-026",
+          "number": "議案第26号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-027",
+          "number": "議案第27号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-028",
+          "number": "議案第28号",
+          "title": "鎌倉市農業委員会の委員の任命について",
+          "result": "原案同意（総員賛成）",
+          "summary": "鎌倉市農業委員会の委員の任命に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-029",
+          "number": "動議",
+          "title": "中澤克之議長への議長職の辞職勧告動議",
+          "result": "可決（賛成多数）",
+          "summary": "6月4日に賛成多数で可決。議長は直ちには辞職せず、8月20日臨時会で辞職が許可された。",
+          "detailStatus": "pending",
+          "discussion": "議会だより第274号の議員別賛否表では退席・除斥も含め公表されている。日向慎吾副議長は議長交代のため採決に参加していない。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-030",
+          "number": "議会議案第1号",
+          "title": "特別自治市構想の法制化及び推進に関する慎重な議論を求める意見書の提出について",
+          "result": "可決（賛成多数）",
+          "summary": "特別自治市構想の法制化及び推進に関する慎重な議論を求める意見書の提出に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-031",
+          "number": "議会議案第2号",
+          "title": "企業版ふるさと納税の適用拡大を求める意見書の提出について",
+          "result": "可決（賛成多数）",
+          "summary": "企業版ふるさと納税の適用拡大を求める意見書の提出に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-032",
+          "number": "議会議案第3号",
+          "title": "議会棟パネル板設置及びネームプレート等購入に関する調査特別委員会の設置について",
+          "result": "可決（賛成多数）",
+          "summary": "議会棟パネル板設置及びネームプレート等購入に関する調査特別委員会の設置に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-033",
+          "number": "動議",
+          "title": "地方自治法第98条第2項の規定に基づく監査請求についての動議",
+          "result": "否決（賛成少数）",
+          "summary": "地方自治法第98条第2項の規定に基づく監査請求についての動議に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-034",
+          "number": "陳情第1号",
+          "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情書",
+          "result": "総務常任委員会へ付託",
+          "summary": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情書に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-035",
+          "number": "陳情第2号",
+          "title": "梶原山地区における地区計画策定手続の是正・再検討を求める陳情",
+          "result": "不採択（賛成少数）",
+          "summary": "梶原山地区における地区計画策定手続の是正・再検討を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-036",
+          "number": "陳情第3号",
+          "title": "鎌倉市スポーツ施設の公平な利用確保と運営の適正化に関する調査の必要性についての陳情書",
+          "result": "観光厚生常任委員会へ付託",
+          "summary": "鎌倉市スポーツ施設の公平な利用確保と運営の適正化に関する調査の必要性についての陳情書に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-037",
+          "number": "陳情第4号",
+          "title": "mRNAワクチンを含む予防接種事業に関する検証・情報公開および住民への説明強化を求める意見書提出についての陳情書",
+          "result": "全議員配付",
+          "summary": "mRNAワクチンを含む予防接種事業に関する検証・情報公開および住民への説明強化を求める意見書提出についての陳情書に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-038",
+          "number": "陳情第5号",
+          "title": "第一種低層住居専用地域の法令趣旨に適合しない店舗に対する市長からの指導を求める陳情",
+          "result": "建設常任委員会へ付託",
+          "summary": "第一種低層住居専用地域の法令趣旨に適合しない店舗に対する市長からの指導を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-039",
+          "number": "陳情第6号",
+          "title": "バス減便と停留所廃止による不便の解消と交通政策の改善を求める陳情書",
+          "result": "建設常任委員会へ付託",
+          "summary": "バス減便と停留所廃止による不便の解消と交通政策の改善を求める陳情書に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-040",
+          "number": "陳情第7号",
+          "title": "精密騒音計（低周波音対応）の市民向け貸出制度の創設に関する陳情",
+          "result": "観光厚生常任委員会へ付託",
+          "summary": "精密騒音計（低周波音対応）の市民向け貸出制度の創設に関する陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-041",
+          "number": "陳情第8号",
+          "title": "笛田公園駐車場の有料化について、その進め方と成果を検証し、市民に公表して意見を問うことを求める陳情",
+          "result": "建設常任委員会へ付託",
+          "summary": "笛田公園駐車場の有料化について、その進め方と成果を検証し、市民に公表して意見を問うことを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-042",
+          "number": "陳情第9号",
+          "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+          "result": "教育こども常任委員会へ付託（議決不要）",
+          "summary": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-043",
+          "number": "陳情第10号",
+          "title": "「鎌倉市公正な職務の執行の確保等に関する条例」を職員が遵守するように徹底し、且つ、不条理な事があれば「鎌倉市職員公益通報制度」を積極的に利用して法を遵守し、倫理を尊重し、公正な職務が遂行できる環境を作ることを要望する陳情",
+          "result": "総務常任委員会へ付託",
+          "summary": "「鎌倉市公正な職務の執行の確保等に関する条例」を職員が遵守するように徹底し、且つ、不条理な事があれば「鎌倉市職員公益通報制度」を積極的に利用して法を遵守し、倫理を尊重し、公正な職務が遂行できる環境を作ることを要望する陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-044",
+          "number": "陳情第11号",
+          "title": "議会運営に精通した非常勤顧問のアドバイザー（相談業務）または議会運営に精通したコンサルタント会社等（行政研究所など）との提携導入の検討を求める陳情",
+          "result": "全議員配付",
+          "summary": "議会運営に精通した非常勤顧問のアドバイザー（相談業務）または議会運営に精通したコンサルタント会社等（行政研究所など）との提携導入の検討を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-045",
+          "number": "陳情第12号",
+          "title": "令和7年9月の改変された「陳情配付等基準」について、変更の起因となった理由を市民に明確に説明するとともに、提出された陳情がどのような理由で拒絶されたのかを市民に明確に説明できるよう制度を改め、議会事務における公明性を高めることを求める陳情",
+          "result": "全議員配付",
+          "summary": "令和7年9月の改変された「陳情配付等基準」について、変更の起因となった理由を市民に明確に説明するとともに、提出された陳情がどのような理由で拒絶されたのかを市民に明確に説明できるよう制度を改め、議会事務における公明性を高めることを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-046",
+          "number": "陳情第13号",
+          "title": "鎌倉市フリースクール等利用児童生徒支援補助金制度についての陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉市フリースクール等利用児童生徒支援補助金制度についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-047",
+          "number": "陳情第14号",
+          "title": "鎌倉市役所本庁舎喫食環境整備についての陳情",
+          "result": "総務常任委員会へ付託",
+          "summary": "鎌倉市役所本庁舎喫食環境整備についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-048",
+          "number": "陳情第15号",
+          "title": "自転車政策の創設及び自転車環境整備の早期導入についての陳情",
+          "result": "建設常任委員会へ付託",
+          "summary": "自転車政策の創設及び自転車環境整備の早期導入についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-049",
+          "number": "陳情第16号",
+          "title": "選挙時の公費申請における不正が起きない対策についての陳情",
+          "result": "全議員配付",
+          "summary": "選挙時の公費申請における不正が起きない対策についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-050",
+          "number": "陳情第17号",
+          "title": "ゴミ収集車の信号無視についての陳情",
+          "result": "全議員配付",
+          "summary": "ゴミ収集車の信号無視についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-051",
+          "number": "陳情第18号",
+          "title": "大型バスに代替できる利便性及び渋滞解消の為に新交通システム（空間交通）の導入を求める陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "大型バスに代替できる利便性及び渋滞解消の為に新交通システム（空間交通）の導入を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-052",
+          "number": "陳情第19号",
+          "title": "道路環境整備についての陳情",
+          "result": "建設常任委員会へ付託",
+          "summary": "道路環境整備についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+        },
+        {
+          "id": "2026-06-regular2-053",
+          "number": "報告第1号",
+          "title": "交通事故に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "交通事故損害賠償361,717円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+        },
+        {
+          "id": "2026-06-regular2-054",
+          "number": "報告第2号",
+          "title": "交通事故に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "交通事故損害賠償369,556円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+        },
+        {
+          "id": "2026-06-regular2-055",
+          "number": "報告第3号",
+          "title": "交通事故に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "交通事故損害賠償165,000円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+        },
+        {
+          "id": "2026-06-regular2-056",
+          "number": "報告第4号",
+          "title": "継続費の逓次繰越しについて（令和8年度鎌倉市一般会計）",
+          "result": "報告（議決なし）",
+          "summary": "一般会計継続費の逓次繰越しの報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+        },
+        {
+          "id": "2026-06-regular2-057",
+          "number": "報告第5号",
+          "title": "繰越明許費について（令和8年度鎌倉市一般会計）",
+          "result": "報告（議決なし）",
+          "summary": "一般会計繰越明許費の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+        },
+        {
+          "id": "2026-06-regular2-058",
+          "number": "報告第6号",
+          "title": "繰越明許費について（令和8年度鎌倉市国民健康保険事業特別会計）",
+          "result": "報告（議決なし）",
+          "summary": "国民健康保険事業特別会計繰越明許費の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+        },
+        {
+          "id": "2026-06-regular2-059",
+          "number": "報告第7号",
+          "title": "事故繰越しについて（令和8年度鎌倉市一般会計）",
+          "result": "報告（議決なし）",
+          "summary": "一般会計事故繰越しの報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+        },
+        {
+          "id": "2026-06-regular2-060",
+          "number": "報告第8号",
+          "title": "事故繰越しについて（令和8年度鎌倉市公共用地先行取得事業特別会計）",
+          "result": "報告（議決なし）",
+          "summary": "公共用地先行取得事業特別会計事故繰越しの報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+        },
+        {
+          "id": "2026-06-regular2-061",
+          "number": "報告第9号",
+          "title": "繰越額使用計画について（令和8年度鎌倉市下水道事業会計）",
+          "result": "報告（議決なし）",
+          "summary": "下水道事業会計繰越額使用計画の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+        },
+        {
+          "id": "2026-06-regular2-062",
+          "number": "報告第10号",
+          "title": "生活保護費返還金等にかかる督促決定についての審査請求に対する裁決の報告について",
+          "result": "報告（議決なし）",
+          "summary": "生活保護費返還金等の督促決定に対する審査請求への裁決の報告。7月15日の議事日程に掲載。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.kensakusystem.jp/kamakura-vod/pdf/R08/00plenary/R080715-nittei.pdf"
+        },
+        {
+          "id": "2026-06-regular2-063",
+          "number": "副議長辞職許可",
+          "title": "児玉文彦副議長の辞職許可について",
+          "result": "許可",
+          "summary": "歴代副議長一覧で児玉文彦副議長の退任は令和8年6月3日とされている。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/rekidaifukugichou.html"
+        },
+        {
+          "id": "2026-06-regular2-064",
+          "number": "副議長選挙",
+          "title": "鎌倉市議会副議長の選挙について",
+          "result": "日向慎吾議員を選出",
+          "summary": "6月3日に副議長選挙が行われ、日向慎吾議員が第76代副議長に就任（令和8年6月3日〜8月20日）。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/rekidaifukugichou.html"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html",
+        "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+        "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf",
+        "https://www.city.kamakura.kanagawa.jp/gikai/rekidaifukugichou.html"
+      ],
+      "questions": [
+        {
+          "member": "前川綾子",
+          "faction": "夢みらい鎌倉",
+          "kind": "一般質問",
+          "topic": "鎌倉駅前屋外広告物・景観、課題のある子への支援",
+          "questionSummary": "鎌倉駅前屋外広告物・景観、課題のある子への支援について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "長嶋竜弘",
+          "faction": "公正と法",
+          "kind": "一般質問",
+          "topic": "ワクチン",
+          "questionSummary": "ワクチンについて質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "岸本都美代",
+          "faction": "公明党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "ケアマネジャー処遇改善、補聴器、肺炎球菌ワクチン",
+          "questionSummary": "ケアマネジャー処遇改善、補聴器、肺炎球菌ワクチンについて質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "吉岡和江",
+          "faction": "日本共産党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "交通対策、健康づくり、公共施設再編",
+          "questionSummary": "交通対策、健康づくり、公共施設再編について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "津野てるひさ",
+          "faction": "公正と法",
+          "kind": "一般質問",
+          "topic": "民泊以外の滞在型事業、流鏑馬教場契約",
+          "questionSummary": "民泊以外の滞在型事業、流鏑馬教場契約について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "上野学",
+          "faction": "鎌倉前進の会",
+          "kind": "一般質問",
+          "topic": "生活と交通、いじめ重大事態、深沢",
+          "questionSummary": "生活と交通、いじめ重大事態、深沢について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "大石香",
+          "faction": "鎌倉前進の会",
+          "kind": "一般質問",
+          "topic": "公共交通政策、公共トイレ、若者孤立",
+          "questionSummary": "公共交通政策、公共トイレ、若者孤立について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "加藤千華",
+          "faction": "鎌倉前進の会",
+          "kind": "一般質問",
+          "topic": "中長期財政計画、暑さ対策",
+          "questionSummary": "中長期財政計画、暑さ対策について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "志田一宏",
+          "faction": "自民党・無所属の会",
+          "kind": "一般質問",
+          "topic": "路面下空洞調査、行政サービス",
+          "questionSummary": "路面下空洞調査、行政サービスについて質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "松中健治",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "泣塔等信仰空間・災害時・道路",
+          "questionSummary": "泣塔等信仰空間・災害時・道路について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "細川まなか",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "DX、保育園利用状況、介護認定、公園犬立ち入り",
+          "questionSummary": "DX、保育園利用状況、介護認定、公園犬立ち入りについて質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "児玉文彦",
+          "faction": "公明党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "災害時対応型公衆トイレ",
+          "questionSummary": "災害時対応型公衆トイレについて質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "中村てつや",
+          "faction": "立憲民主党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "包括的性教育、外出困難者支援、教育と福祉の連携",
+          "questionSummary": "包括的性教育、外出困難者支援、教育と福祉の連携について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "岡崎修也",
+          "faction": "鎌倉前進の会",
+          "kind": "一般質問",
+          "topic": "深沢地域整備、熱中症、スポーツ政策",
+          "questionSummary": "深沢地域整備、熱中症、スポーツ政策について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "重黒木優平",
+          "faction": "公正と法",
+          "kind": "一般質問",
+          "topic": "大船駅周辺騒音・客引き、歳入確保等",
+          "questionSummary": "大船駅周辺騒音・客引き、歳入確保等について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "藤本あさこ",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "不登校児保護者離職、性犯罪、共生社会",
+          "questionSummary": "不登校児保護者離職、性犯罪、共生社会について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "岡田かずのり",
+          "faction": "立憲民主党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "玉縄と大船のまちづくり等",
+          "questionSummary": "玉縄と大船のまちづくり等について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "武野裕子",
+          "faction": "日本共産党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "エアコン購入補助、収蔵品津波対策等",
+          "questionSummary": "エアコン購入補助、収蔵品津波対策等について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "小野田康成",
+          "faction": "夢みらい鎌倉",
+          "kind": "一般質問",
+          "topic": "特別自治市構想",
+          "questionSummary": "特別自治市構想について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "日向慎吾",
+          "faction": "夢みらい鎌倉",
+          "kind": "一般質問",
+          "topic": "移動支援・移動販売",
+          "questionSummary": "移動支援・移動販売について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        },
+        {
+          "member": "水上武史",
+          "faction": "公明党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "こどものSOS、高次脳機能障害",
+          "questionSummary": "こどものSOS、高次脳機能障害について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf",
+          "answerSummary": "議会だより第274号に質問・答弁要旨が掲載されている（詳細は同号参照）。"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-extra2",
+      "name": "令和8年8月臨時会",
+      "type": "臨時会",
+      "startDate": "2026-08-20",
+      "endDate": "2026-08-20",
+      "status": "held",
+      "overview": "8月20日に開会し同日閉会。正副議長の辞職許可と選挙が行われ、議長に日向慎吾議員（第71代）、副議長に森功一議員（第77代）が就任。市長提出2件（下水道事業会計補正予算専決処分の承認、監査委員選任同意）を承認・同意し、報告3件を受けた。一般質問はなし。",
+      "notes": "会期ページ掲載は市長提出2件と正副議長選挙。報告第11〜13号は提案議案件名一覧で補完。辞職許可・選挙は個別案件として数えた。",
+      "bills": [
+        {
+          "id": "2026-08-extra2-001",
+          "number": "議長辞職許可",
+          "title": "中澤克之議長の辞職許可について",
+          "result": "許可",
+          "summary": "6月定例会で辞職勧告動議が可決されていた中澤克之議長が8月20日に辞職し、許可された。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/gityofukugityou.html"
+        },
+        {
+          "id": "2026-08-extra2-002",
+          "number": "副議長辞職許可",
+          "title": "日向慎吾副議長の辞職許可について",
+          "result": "許可",
+          "summary": "日向慎吾副議長が議長選挙に伴い副議長を辞職した。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/gityofukugityou.html"
+        },
+        {
+          "id": "2026-08-extra2-003",
+          "number": "議長選挙",
+          "title": "鎌倉市議会議長の選挙について",
+          "result": "日向慎吾議員を選出",
+          "summary": "日向慎吾議員が第71代議長に就任（令和8年8月20日〜）。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/gityofukugityou.html"
+        },
+        {
+          "id": "2026-08-extra2-004",
+          "number": "副議長選挙",
+          "title": "鎌倉市議会副議長の選挙について",
+          "result": "森功一議員を選出",
+          "summary": "森功一議員が第77代副議長に就任（令和8年8月20日〜）。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/gityofukugityou.html"
+        },
+        {
+          "id": "2026-08-extra2-005",
+          "number": "議案第29号",
+          "title": "令和8年度鎌倉市下水道事業会計補正予算（第2号）に係る専決処分の承認について",
+          "result": "原案承認（総員賛成）",
+          "summary": "令和8年度鎌倉市下水道事業会計補正予算（第2号）に係る専決処分の承認に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260820.html"
+        },
+        {
+          "id": "2026-08-extra2-006",
+          "number": "議案第30号",
+          "title": "鎌倉市監査委員の選任について",
+          "result": "原案同意（賛成多数）",
+          "summary": "監査委員に上野学議員が選任され、8月21日から就任。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/20260820.html"
+        },
+        {
+          "id": "2026-08-extra2-007",
+          "number": "報告第11号",
+          "title": "工事請負契約の変更に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "第一中学校通学路法面整備工事の工事請負契約変更に係る専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/anken0808.pdf"
+        },
+        {
+          "id": "2026-08-extra2-008",
+          "number": "報告第12号",
+          "title": "交通事故に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "交通事故損害賠償271,700円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/anken0808.pdf"
+        },
+        {
+          "id": "2026-08-extra2-009",
+          "number": "報告第13号",
+          "title": "交通事故に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "交通事故損害賠償10,835円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/anken0808.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.kamakura.kanagawa.jp/gikai/20260820.html",
+        "https://www.city.kamakura.kanagawa.jp/gikai/gityofukugityou.html",
+        "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/anken0808.pdf",
+        "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/275.pdf"
+      ],
+      "questions": []
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年9月定例会",
+      "type": "定例会",
+      "startDate": "2026-09-02",
+      "endDate": "2026-10-01",
+      "status": "held",
+      "overview": "9月2日開会、10月1日閉会。一般質問19名。令和7年度決算7件（議案第38〜44号）を決算等審査特別委員会で審査しすべて認定（大船駅東口再開発特別会計は可否同数で議長裁決）。職員等カスタマー・ハラスメント防止条例と宿泊税条例を新たに制定。中澤克之議員への問責決議を可決。請願1件採択、陳情54件は採択4件・不採択13件・継続審査や全議員配付など。",
+      "notes": "報告第14〜16号は提案議案件名一覧で補完。陳情は当該会期提出分のみ掲載し、継続審査分のその後の扱いは全件追跡できていない。賛否数値は原則未公表で、議員別賛否は議会だより第275号で主な議案のみ公表。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-001",
+          "number": "議案第31号",
+          "title": "市道路線の認定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "市道路線の認定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-002",
+          "number": "議案第32号",
+          "title": "特定事業契約の変更について",
+          "result": "原案可決（総員賛成）",
+          "summary": "特定事業契約の変更に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-003",
+          "number": "議案第33号",
+          "title": "業務委託契約の締結について",
+          "result": "原案可決（総員賛成）",
+          "summary": "業務委託契約の締結に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-004",
+          "number": "議案第34号",
+          "title": "物件供給契約の締結について",
+          "result": "原案可決（賛成多数）",
+          "summary": "物件供給契約の締結に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-005",
+          "number": "議案第35号",
+          "title": "不動産の取得について",
+          "result": "原案可決（総員賛成）",
+          "summary": "不動産の取得に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-006",
+          "number": "議案第36号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "指定管理者の指定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-007",
+          "number": "議案第37号",
+          "title": "所有権移転登記手続請求控訴事件の控訴人との和解について",
+          "result": "原案可決（総員賛成）",
+          "summary": "所有権移転登記手続請求控訴事件の控訴人との和解に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-008",
+          "number": "議案第38号",
+          "title": "令和7年度鎌倉市一般会計歳入歳出決算の認定について",
+          "result": "原案認定（賛成多数）",
+          "summary": "令和7年度鎌倉市一般会計歳入歳出決算の認定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-009",
+          "number": "議案第39号",
+          "title": "令和7年度鎌倉都市計画事業大船駅東口市街地再開発事業特別会計歳入歳出決算の認定について",
+          "result": "原案認定（可否同数により議長裁決）",
+          "summary": "令和7年度大船駅東口市街地再開発事業特別会計決算の認定議案。可否同数となり、議長裁決により認定された。",
+          "detailStatus": "pending",
+          "discussion": "決算等審査特別委員会で審査され、本会議採決は可否同数で議長裁決となった。賛否の数値は公表されていない。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-010",
+          "number": "議案第40号",
+          "title": "令和7年度鎌倉市国民健康保険事業特別会計歳入歳出決算の認定について",
+          "result": "原案認定（賛成多数）",
+          "summary": "令和7年度鎌倉市国民健康保険事業特別会計歳入歳出決算の認定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-011",
+          "number": "議案第41号",
+          "title": "令和7年度鎌倉市公共用地先行取得事業特別会計歳入歳出決算の認定について",
+          "result": "原案認定（賛成多数）",
+          "summary": "令和7年度鎌倉市公共用地先行取得事業特別会計歳入歳出決算の認定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-012",
+          "number": "議案第42号",
+          "title": "令和7年度鎌倉市介護保険事業特別会計歳入歳出決算の認定について",
+          "result": "原案認定（総員賛成）",
+          "summary": "令和7年度鎌倉市介護保険事業特別会計歳入歳出決算の認定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-013",
+          "number": "議案第43号",
+          "title": "令和7年度鎌倉市後期高齢者医療事業特別会計歳入歳出決算の認定について",
+          "result": "原案認定（総員賛成）",
+          "summary": "令和7年度鎌倉市後期高齢者医療事業特別会計歳入歳出決算の認定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-014",
+          "number": "議案第44号",
+          "title": "令和7年度鎌倉市下水道事業会計剰余金の処分及び決算の認定について",
+          "result": "原案可決及び認定（総員賛成）",
+          "summary": "令和7年度鎌倉市下水道事業会計剰余金の処分及び決算の認定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-015",
+          "number": "議案第45号",
+          "title": "鎌倉市職員等カスタマー・ハラスメント防止等に関する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市職員等カスタマー・ハラスメント防止等に関する条例を新たに制定する条例案。賛成多数で可決。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-016",
+          "number": "議案第46号",
+          "title": "鎌倉市宿泊税条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市宿泊税条例を新たに制定する条例案。賛成多数で可決。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-017",
+          "number": "議案第47号",
+          "title": "鎌倉市認可地縁団体印鑑条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市認可地縁団体印鑑条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-018",
+          "number": "議案第48号",
+          "title": "鎌倉市非常勤特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市非常勤特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-019",
+          "number": "議案第49号",
+          "title": "鎌倉市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-020",
+          "number": "議案第50号",
+          "title": "鎌倉市営住宅条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市営住宅条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-021",
+          "number": "議案第51号",
+          "title": "鎌倉市都市景観条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市都市景観条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-022",
+          "number": "議案第52号",
+          "title": "令和8年度鎌倉市一般会計補正予算（第3号）",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和8年度鎌倉市一般会計補正予算（第3号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-023",
+          "number": "議案第53号",
+          "title": "令和8年度鎌倉市下水道事業会計補正予算（第3号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和8年度鎌倉市下水道事業会計補正予算（第3号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-024",
+          "number": "議案第54号",
+          "title": "令和8年度鎌倉市一般会計補正予算（第4号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和8年度鎌倉市一般会計補正予算（第4号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-025",
+          "number": "議案第55号",
+          "title": "令和8年度鎌倉市下水道事業会計補正予算（第4号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和8年度鎌倉市下水道事業会計補正予算（第4号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-026",
+          "number": "議案第56号",
+          "title": "工事請負契約の締結について",
+          "result": "原案可決（総員賛成）",
+          "summary": "工事請負契約の締結に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-027",
+          "number": "議案第57号",
+          "title": "工事請負契約解除に係る和解について",
+          "result": "原案可決（賛成多数）",
+          "summary": "工事請負契約解除に係る和解に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-028",
+          "number": "議案第58号",
+          "title": "令和8年度鎌倉市一般会計補正予算（第5号）",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和8年度鎌倉市一般会計補正予算（第5号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-029",
+          "number": "議会議案第4号",
+          "title": "中澤克之議員に対する問責決議について",
+          "result": "可決（賛成多数）",
+          "summary": "前議長の中澤克之議員に対する問責決議。9月9日に賛成多数で可決。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-030",
+          "number": "議会議案第5号",
+          "title": "鎌倉市議会ハラスメント防止条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市議会ハラスメント防止条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-031",
+          "number": "議会議案第6号",
+          "title": "介護保険サービス及び障害福祉サービスに係る地域区分の現行維持を求める意見書の提出について",
+          "result": "可決（総員賛成）",
+          "summary": "介護保険サービス及び障害福祉サービスに係る地域区分の現行維持を求める意見書の提出に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-032",
+          "number": "請願第1号",
+          "title": "京急バス鎌倉駅・鎌倉山路線の廃止に伴う地域公共交通の確保についての請願書",
+          "result": "採択（総員賛成）",
+          "summary": "京急バス鎌倉駅・鎌倉山路線の廃止に伴う地域公共交通の確保についての請願書に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-033",
+          "number": "陳情第20号",
+          "title": "「鎌倉市公正な職務の執行の確保等に関する条例」を職員が遵守するように徹底し、且つ、不条理な事があれば「鎌倉市職員公益通報制度」を積極的に利用して法を遵守し、倫理を尊重し、公正な職務が遂行できる環境を作ることを要望する陳情",
+          "result": "総務常任委員会へ付託（議決不要）",
+          "summary": "「鎌倉市公正な職務の執行の確保等に関する条例」を職員が遵守するように徹底し、且つ、不条理な事があれば「鎌倉市職員公益通報制度」を積極的に利用して法を遵守し、倫理を尊重し、公正な職務が遂行できる環境を作ることを要望する陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-034",
+          "number": "陳情第21号",
+          "title": "現行の陳情配付等基準変更の詳細な理由を説明する事、新たに基準見直しを検討する事、中沢議長（当時）が却下した理由と陳情書の事務処理を明確に提出者に伝えることを求める陳情",
+          "result": "全議員配付",
+          "summary": "現行の陳情配付等基準変更の詳細な理由を説明する事、新たに基準見直しを検討する事、中沢議長（当時）が却下した理由と陳情書の事務処理を明確に提出者に伝えることを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-035",
+          "number": "陳情第22号",
+          "title": "通院対策についての陳情",
+          "result": "観光厚生常任委員会へ付託（閉会中継続審査）",
+          "summary": "通院対策についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-036",
+          "number": "陳情第23号",
+          "title": "重度障害者医療費助成制度継続についての陳情",
+          "result": "観光厚生常任委員会へ付託（閉会中継続審査）",
+          "summary": "重度障害者医療費助成制度継続についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-037",
+          "number": "陳情第24号",
+          "title": "昨年9月に改定された陳情配付基準等の見直しを求める陳情",
+          "result": "全議員配付",
+          "summary": "昨年9月に改定された陳情配付基準等の見直しを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-038",
+          "number": "陳情第25号",
+          "title": "由比ガ浜の電柱撤去並びに地下化の補正予算案に関して経緯を調べ市長の政治責任を問うよう求める陳情",
+          "result": "観光厚生常任委員会へ付託（議決不要）",
+          "summary": "由比ガ浜の電柱撤去並びに地下化の補正予算案に関して経緯を調べ市長の政治責任を問うよう求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-039",
+          "number": "陳情第26号",
+          "title": "（仮称）鎌倉市雪ノ下PROJECTに対する住民への配慮を求める陳情書",
+          "result": "建設常任委員会へ付託（閉会中継続審査）",
+          "summary": "（仮称）鎌倉市雪ノ下PROJECTに対する住民への配慮を求める陳情書に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-040",
+          "number": "陳情第27号",
+          "title": "保育園の遅刻登園ルールの見直しについての陳情",
+          "result": "教育こども常任委員会へ付託（閉会中継続審査）",
+          "summary": "保育園の遅刻登園ルールの見直しについての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-041",
+          "number": "陳情第28号",
+          "title": "保育園におけるティッシュペーパー・ビニール袋の持参方法の見直しについての陳情",
+          "result": "採択（総員賛成）",
+          "summary": "保育園におけるティッシュペーパー・ビニール袋の持参方法の見直しについての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-042",
+          "number": "陳情第29号",
+          "title": "他自治体の保育実践を鎌倉市立保育園の改善につなげる仕組みづくりについての陳情",
+          "result": "採択（賛成多数）",
+          "summary": "他自治体の保育実践を鎌倉市立保育園の改善につなげる仕組みづくりについての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-043",
+          "number": "陳情第30号",
+          "title": "旧前田邸別邸洋館の解体をやめて保存活用することを求める陳情",
+          "result": "観光厚生常任委員会へ付託（閉会中継続審査）",
+          "summary": "旧前田邸別邸洋館の解体をやめて保存活用することを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-044",
+          "number": "陳情第31号",
+          "title": "山ノ内地区における防災公園の整備およびその用地取得に関する陳情",
+          "result": "建設常任委員会へ付託（閉会中継続審査）",
+          "summary": "山ノ内地区における防災公園の整備およびその用地取得に関する陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-045",
+          "number": "陳情第32号",
+          "title": "給食で子どもの成長に必要な栄養と食育を提供することを求める陳情",
+          "result": "教育こども常任委員会へ付託（閉会中継続審査）",
+          "summary": "給食で子どもの成長に必要な栄養と食育を提供することを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-046",
+          "number": "陳情第33号",
+          "title": "笛田公園駐車場について、有料化の在り方の全面的な見直しを求める陳情",
+          "result": "建設常任委員会へ付託（閉会中継続審査）",
+          "summary": "笛田公園駐車場について、有料化の在り方の全面的な見直しを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-047",
+          "number": "陳情第34号",
+          "title": "議会運営委員会の審議やり直しと栗原議員（当時）の名誉回復を求める陳情",
+          "result": "全議員配付",
+          "summary": "議会運営委員会の審議やり直しと栗原議員（当時）の名誉回復を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-048",
+          "number": "陳情第35号",
+          "title": "教育行政及び議会対応における組織的不全の検証外部調査及び再発防止を求める陳情",
+          "result": "全議員配付",
+          "summary": "教育行政及び議会対応における組織的不全の検証外部調査及び再発防止を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-049",
+          "number": "陳情第36号",
+          "title": "自転車政策の早期導入についての陳情",
+          "result": "不採択（賛成少数）",
+          "summary": "自転車政策の早期導入についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-050",
+          "number": "陳情第37号",
+          "title": "大型バスに代替可能な空間交通導入についての陳情",
+          "result": "全議員配付",
+          "summary": "大型バスに代替可能な空間交通導入についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-051",
+          "number": "陳情第38号",
+          "title": "鎌倉市役所本庁舎に喫食環境を求める陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "鎌倉市役所本庁舎に喫食環境を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-052",
+          "number": "陳情第39号",
+          "title": "道路環境整備についての陳情",
+          "result": "建設常任委員会へ付託（閉会中継続審査）",
+          "summary": "道路環境整備についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-053",
+          "number": "陳情第40号",
+          "title": "新型コロナワクチン接種中止についての陳情",
+          "result": "不採択（賛成少数）",
+          "summary": "新型コロナワクチン接種中止についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-054",
+          "number": "陳情第41号",
+          "title": "HPVワクチン含めたワクチン禁止についての陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "HPVワクチン含めたワクチン禁止についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-055",
+          "number": "陳情第42号",
+          "title": "マスクについてのデメリット、安全性PRについての陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "マスクについてのデメリット、安全性PRについての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-056",
+          "number": "陳情第43号",
+          "title": "自転車及びバイク駐輪場整備拡張についての陳情",
+          "result": "建設常任委員会へ付託（閉会中継続審査）",
+          "summary": "自転車及びバイク駐輪場整備拡張についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-057",
+          "number": "陳情第44号",
+          "title": "鎌倉市役所、深沢との両輪、民間資本計画中止についての陳情",
+          "result": "不採択（賛成少数）",
+          "summary": "鎌倉市役所、深沢との両輪、民間資本計画中止についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-058",
+          "number": "陳情第45号",
+          "title": "きらら鎌倉の環境整備についての陳情",
+          "result": "教育こども常任委員会へ付託（議決不要）",
+          "summary": "きらら鎌倉の環境整備についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-059",
+          "number": "陳情第46号",
+          "title": "深沢地域の開発方向性についての陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "深沢地域の開発方向性についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-060",
+          "number": "陳情第47号",
+          "title": "パークアンドライド復活と拡張についての陳情",
+          "result": "建設常任委員会へ付託（閉会中継続審査）",
+          "summary": "パークアンドライド復活と拡張についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-061",
+          "number": "陳情第48号",
+          "title": "海岸線の整備についての陳情",
+          "result": "建設常任委員会へ付託（議決不要）",
+          "summary": "海岸線の整備についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-062",
+          "number": "陳情第49号",
+          "title": "指定管理制度廃止についての陳情",
+          "result": "全議員配付",
+          "summary": "指定管理制度廃止についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-063",
+          "number": "陳情第50号",
+          "title": "海岸線、津波対策ランプ導入についての陳情",
+          "result": "総務常任委員会へ付託（議決不要）",
+          "summary": "海岸線、津波対策ランプ導入についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-064",
+          "number": "陳情第51号",
+          "title": "海岸線、自転車歩行者分離についての陳情",
+          "result": "建設常任委員会へ付託（議決不要）",
+          "summary": "海岸線、自転車歩行者分離についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-065",
+          "number": "陳情第52号",
+          "title": "鎌倉高校前、撮影ポイントについての陳情",
+          "result": "観光厚生常任委員会へ付託（議決不要）",
+          "summary": "鎌倉高校前、撮影ポイントについての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-066",
+          "number": "陳情第53号",
+          "title": "ゴミ箱設置についての陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "ゴミ箱設置についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-067",
+          "number": "陳情第54号",
+          "title": "有料ゴミ袋廃止についての陳情",
+          "result": "不採択（賛成少数）",
+          "summary": "有料ゴミ袋廃止についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-068",
+          "number": "陳情第55号",
+          "title": "江の電極楽寺車庫上に江の電ミュージアム設置についての陳情",
+          "result": "全議員配付",
+          "summary": "江の電極楽寺車庫上に江の電ミュージアム設置についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-069",
+          "number": "陳情第56号",
+          "title": "江の電107、整備と屋根設置についての陳情",
+          "result": "不採択（賛成少数）",
+          "summary": "江の電107、整備と屋根設置についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-070",
+          "number": "陳情第57号",
+          "title": "若宮大路、自転車歩行者分離についての陳情",
+          "result": "建設常任委員会へ付託（議決不要）",
+          "summary": "若宮大路、自転車歩行者分離についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-071",
+          "number": "陳情第58号",
+          "title": "鎌倉中央体育館、フェンスこわれテープについての陳情",
+          "result": "観光厚生常任委員会へ付託（議決不要）",
+          "summary": "鎌倉中央体育館、フェンスこわれテープについての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-072",
+          "number": "陳情第59号",
+          "title": "市役所角交番前で大きな声で掛け声かけられる方排除で静かな街をとり戻したいについての陳情",
+          "result": "全議員配付",
+          "summary": "市役所角交番前で大きな声で掛け声かけられる方排除で静かな街をとり戻したいについての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-073",
+          "number": "陳情第60号",
+          "title": "大船駅ペデストリアンデッキ全屋根化についての陳情",
+          "result": "建設常任委員会へ付託（閉会中継続審査）",
+          "summary": "大船駅ペデストリアンデッキ全屋根化についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-074",
+          "number": "陳情第61号",
+          "title": "大船駅道路との立体交差化についての陳情",
+          "result": "不採択（賛成少数）",
+          "summary": "大船駅道路との立体交差化についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-075",
+          "number": "陳情第62号",
+          "title": "図書館の充電とWifi環境整備についての陳情",
+          "result": "教育こども常任委員会へ付託（閉会中継続審査）",
+          "summary": "図書館の充電とWifi環境整備についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-076",
+          "number": "陳情第63号",
+          "title": "新設図書館についての陳情",
+          "result": "教育こども常任委員会へ付託（議決不要）",
+          "summary": "新設図書館についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-077",
+          "number": "陳情第64号",
+          "title": "各行政センターに喫食環境を求める陳情",
+          "result": "総務常任委員会へ付託（議決不要）",
+          "summary": "各行政センターに喫食環境を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-078",
+          "number": "陳情第65号",
+          "title": "鎌倉駅西口時計台大屋根設置についての陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "鎌倉駅西口時計台大屋根設置についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-079",
+          "number": "陳情第66号",
+          "title": "鎌倉市役所駐輪システムについての陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "鎌倉市役所駐輪システムについての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-080",
+          "number": "陳情第67号",
+          "title": "旧前田邸保存活用についての陳情",
+          "result": "観光厚生常任委員会へ付託（閉会中継続審査）",
+          "summary": "旧前田邸保存活用についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-081",
+          "number": "陳情第68号",
+          "title": "学校給食を恒常的に喫食しない児童への食費支援についての陳情",
+          "result": "採択（総員賛成）",
+          "summary": "学校給食を恒常的に喫食しない児童への食費支援についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-082",
+          "number": "陳情第69号",
+          "title": "鎌倉文学館敷地内の旧前田邸を保存活用することを求める陳情",
+          "result": "観光厚生常任委員会へ付託（閉会中継続審査）",
+          "summary": "鎌倉文学館敷地内の旧前田邸を保存活用することを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-083",
+          "number": "陳情第70号",
+          "title": "学びの多様化学校「由比ガ浜中学校」の入学選考における不透明性及び公立中学校としての選抜の是正を求める陳情",
+          "result": "採択（賛成多数）",
+          "summary": "学びの多様化学校「由比ガ浜中学校」の入学選考における不透明性及び公立中学校としての選抜の是正を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-084",
+          "number": "陳情第71号",
+          "title": "由比ガ浜4丁目マンション計画（R5-1）についての鎌倉市の許認可事務についての陳情",
+          "result": "建設常任委員会へ付託（閉会中継続審査）",
+          "summary": "由比ガ浜4丁目マンション計画（R5-1）についての鎌倉市の許認可事務についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-085",
+          "number": "陳情第72号",
+          "title": "陳情取扱いルールの変更を見直すよう求める陳情",
+          "result": "全議員配付",
+          "summary": "陳情取扱いルールの変更を見直すよう求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-086",
+          "number": "陳情第73号",
+          "title": "鎌倉市議会棟ロビーの市民開放および応接セットの再設置を求める陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉市議会棟ロビーの市民開放および応接セットの再設置を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+        },
+        {
+          "id": "2026-09-regular3-087",
+          "number": "報告第14号",
+          "title": "継続費の精算報告について",
+          "result": "報告（議決なし）",
+          "summary": "継続費の精算に関する報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/1_1_r8_ankenlist.pdf"
+        },
+        {
+          "id": "2026-09-regular3-088",
+          "number": "報告第15号",
+          "title": "令和7年度決算に基づく健全化判断比率の報告について",
+          "result": "報告（議決なし）",
+          "summary": "令和7年度決算に基づく健全化判断比率の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/1_1_r8_ankenlist.pdf"
+        },
+        {
+          "id": "2026-09-regular3-089",
+          "number": "報告第16号",
+          "title": "令和7年度決算に基づく資金不足比率の報告について",
+          "result": "報告（議決なし）",
+          "summary": "令和7年度決算に基づく資金不足比率の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/1_1_r8_ankenlist.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html",
+        "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/275.pdf",
+        "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/1_1_r8_ankenlist.pdf"
+      ],
+      "questions": [
+        {
+          "member": "児玉文彦",
+          "faction": "公明党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "鎌倉山行き路線バス廃止、基金と市債",
+          "questionSummary": "鎌倉山行き路線バス廃止、基金と市債について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "長嶋竜弘",
+          "faction": "公正と法",
+          "kind": "一般質問",
+          "topic": "新庁舎整備と深沢地域整備",
+          "questionSummary": "新庁舎整備と深沢地域整備について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "水上武史",
+          "faction": "公明党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "性暴力のない学校・地域、骨粗しょう症検診、ピロリ菌検診、公共スポーツ施設料金",
+          "questionSummary": "性暴力のない学校・地域、骨粗しょう症検診、ピロリ菌検診、公共スポーツ施設料金について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "大石香",
+          "faction": "鎌倉前進の会",
+          "kind": "一般質問",
+          "topic": "高校入試評価、給食無償化、避難所",
+          "questionSummary": "高校入試評価、給食無償化、避難所について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "小野田康成",
+          "faction": "夢みらい鎌倉",
+          "kind": "一般質問",
+          "topic": "ラジオ体操、青少年指導員、指定避難所",
+          "questionSummary": "ラジオ体操、青少年指導員、指定避難所について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "重黒木優平",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "災害、国の経済対策と市財政、市民の声、進捗確認",
+          "questionSummary": "災害、国の経済対策と市財政、市民の声、進捗確認について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "岸本都美代",
+          "faction": "公明党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "健康づくり・膵がん早期発見、介護員処遇改善",
+          "questionSummary": "健康づくり・膵がん早期発見、介護員処遇改善について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "武野裕子",
+          "faction": "日本共産党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "平和の学校・非核三原則、図書館",
+          "questionSummary": "平和の学校・非核三原則、図書館について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "藤本あさこ",
+          "faction": "自民党・無所属の会",
+          "kind": "一般質問",
+          "topic": "人事制度ジェンダー格差、女性就労意識調査、ジェンダー主流化",
+          "questionSummary": "人事制度ジェンダー格差、女性就労意識調査、ジェンダー主流化について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "中村てつや",
+          "faction": "立憲民主党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "児童生徒交通費、女性相談窓口、社会福祉職採用",
+          "questionSummary": "児童生徒交通費、女性相談窓口、社会福祉職採用について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "細川まなか",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "夏休み子どもの居場所、ペット避難、認知症対策、市内移動手段",
+          "questionSummary": "夏休み子どもの居場所、ペット避難、認知症対策、市内移動手段について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "岡田かずのり",
+          "faction": "立憲民主党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "京急バス廃止対応、汚水改築、旧前田家住宅、大船駅周辺、庁舎等整備、ふるさと納税",
+          "questionSummary": "京急バス廃止対応、汚水改築、旧前田家住宅、大船駅周辺、庁舎等整備、ふるさと納税について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "前川綾子",
+          "faction": "夢みらい鎌倉",
+          "kind": "一般質問",
+          "topic": "介護現場ハラスメント、学校・警察連絡協議会",
+          "questionSummary": "介護現場ハラスメント、学校・警察連絡協議会について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "加藤千華",
+          "faction": "鎌倉前進の会",
+          "kind": "一般質問",
+          "topic": "過去質問進捗確認、鎌倉彫普及、観光政策、環境保全、未病対策",
+          "questionSummary": "過去質問進捗確認、鎌倉彫普及、観光政策、環境保全、未病対策について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "津野てるひさ",
+          "faction": "公正と法",
+          "kind": "一般質問",
+          "topic": "関谷流鏑馬教場とスポーツ施設、災害対策、民泊",
+          "questionSummary": "関谷流鏑馬教場とスポーツ施設、災害対策、民泊について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "中澤克之",
+          "faction": "公正と法",
+          "kind": "一般質問",
+          "topic": "市長政治姿勢、契約、いじめ・ひきこもり、下水道、公共施設、不祥事、防災、歴史、選挙等",
+          "questionSummary": "市長政治姿勢、契約、いじめ・ひきこもり、下水道、公共施設、不祥事、防災、歴史、選挙等について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "吉岡和江",
+          "faction": "日本共産党鎌倉市議会議員団",
+          "kind": "一般質問",
+          "topic": "村岡新駅と深沢・市役所移転、社会福祉法改正、健康づくりと加齢性難聴",
+          "questionSummary": "村岡新駅と深沢・市役所移転、社会福祉法改正、健康づくりと加齢性難聴について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "松中健治",
+          "faction": "無所属",
+          "kind": "一般質問",
+          "topic": "有事シェルター、異常気象、交通問題",
+          "questionSummary": "有事シェルター、異常気象、交通問題について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        },
+        {
+          "member": "岡崎修也",
+          "faction": "鎌倉前進の会",
+          "kind": "一般質問",
+          "topic": "地域ウェルネス推進",
+          "questionSummary": "地域ウェルネス推進について質問した（通告項目・議会だよりの要旨に基づく）。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年12月定例会",
+      "type": "定例会",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-18",
+      "status": "held",
+      "overview": "12月2日開会、12月18日閉会。一般質問は12月2〜8日に実施（質問者・テーマの公式PDFを取得できず未収録）。市長提出30件はすべて可決・承認・同意し、一般会計補正予算第7号は修正可決。本庁舎整備基金条例・公共公益施設整備基金条例の改正も賛成多数で可決。議員提出では11月26日付記者発表の事実関係解明調査特別委員会設置が可決。陳情58件は全議員配付が多数で、採択1件・不採択7件・継続審査など。",
+      "notes": "陳情第80〜85号等は公式件名が長文のため要約表記したものがある（公式会期ページで全文確認が必要）。報告第17〜19号は提案議案件名一覧で補完。議会だよりの12月定例会号は調査時点で未発行のため、議員別賛否・答弁要旨は未確認。賛否数値は原則未公表。",
+      "bills": [
+        {
+          "id": "2026-12-regular4-001",
+          "number": "議案第59号",
+          "title": "令和8年度鎌倉市一般会計補正予算（第6号）に係る専決処分の承認について",
+          "result": "原案承認（総員賛成）",
+          "summary": "令和8年度鎌倉市一般会計補正予算（第6号）に係る専決処分の承認に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-002",
+          "number": "議案第60号",
+          "title": "令和8年度鎌倉市下水道事業会計補正予算（第5号）に係る専決処分の承認について",
+          "result": "原案承認（総員賛成）",
+          "summary": "令和8年度鎌倉市下水道事業会計補正予算（第5号）に係る専決処分の承認に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-003",
+          "number": "議案第61号",
+          "title": "不動産の取得について",
+          "result": "原案可決（総員賛成）",
+          "summary": "不動産の取得に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-004",
+          "number": "議案第62号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "指定管理者の指定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-005",
+          "number": "議案第63号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "指定管理者の指定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-006",
+          "number": "議案第64号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "指定管理者の指定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-007",
+          "number": "議案第65号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "指定管理者の指定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-008",
+          "number": "議案第66号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "指定管理者の指定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-009",
+          "number": "議案第67号",
+          "title": "大船地区市民農園の管理に起因する事故による市の義務に属する損害賠償の額の決定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "大船地区市民農園の管理に起因する事故による市の義務に属する損害賠償の額の決定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-010",
+          "number": "議案第68号",
+          "title": "緑地管理に起因する事故による市の義務に属する損害賠償の額の決定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "緑地管理に起因する事故による市の義務に属する損害賠償の額の決定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-011",
+          "number": "議案第69号",
+          "title": "緑地管理に起因する事故による市の義務に属する損害賠償の額の決定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "緑地管理に起因する事故による市の義務に属する損害賠償の額の決定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-012",
+          "number": "議案第70号",
+          "title": "遊休農地解消業務の遂行に起因する事故による市の義務に属する損害賠償の額の決定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "遊休農地解消業務の遂行に起因する事故による市の義務に属する損害賠償の額の決定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-013",
+          "number": "議案第71号",
+          "title": "鎌倉市本庁舎整備基金条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市本庁舎整備基金条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-014",
+          "number": "議案第72号",
+          "title": "鎌倉市市税条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市市税条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-015",
+          "number": "議案第73号",
+          "title": "鎌倉市子育て支援センター条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市子育て支援センター条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-016",
+          "number": "議案第74号",
+          "title": "鎌倉市家庭的保育事業等の設備及び運営に関する基準を定める条例及び鎌倉市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市家庭的保育事業等の設備及び運営に関する基準を定める条例及び鎌倉市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-017",
+          "number": "議案第75号",
+          "title": "鎌倉市一般廃棄物処理施設建設基金の設置及び管理に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市一般廃棄物処理施設建設基金の設置及び管理に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-018",
+          "number": "議案第76号",
+          "title": "鎌倉市開発事業における手続及び基準等に関する条例等の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市開発事業における手続及び基準等に関する条例等の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-019",
+          "number": "議案第77号",
+          "title": "鎌倉市下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市下水道事業の設置等に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-020",
+          "number": "議案第78号",
+          "title": "鎌倉市下水道条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市下水道条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-021",
+          "number": "議案第79号",
+          "title": "鎌倉市建築基準条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市建築基準条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-022",
+          "number": "議案第80号",
+          "title": "鎌倉市公共公益施設整備基金の設置、管理及び処分に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（賛成多数）",
+          "summary": "鎌倉市公共公益施設整備基金の設置、管理及び処分に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-023",
+          "number": "議案第81号",
+          "title": "鎌倉市火災予防条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市火災予防条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-024",
+          "number": "議案第82号",
+          "title": "山崎浄化センタースポーツ等広場条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "山崎浄化センタースポーツ等広場条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-025",
+          "number": "議案第83号",
+          "title": "鎌倉市文学館条例の停止に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市文学館条例の停止に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-026",
+          "number": "議案第84号",
+          "title": "令和8年度鎌倉市一般会計補正予算（第7号）",
+          "result": "修正可決（賛成多数）",
+          "summary": "令和8年度一般会計補正予算（第7号）。総務常任委員会付託を経て12月18日に修正可決（賛成多数）。",
+          "detailStatus": "pending",
+          "discussion": "修正内容の詳細は本調査では公式資料で確認できていない。賛否数値は未公表で賛成多数の区分のみ。",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-027",
+          "number": "議案第85号",
+          "title": "令和8年度鎌倉市下水道事業会計補正予算（第6号）",
+          "result": "原案可決（賛成多数）",
+          "summary": "令和8年度鎌倉市下水道事業会計補正予算（第6号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-028",
+          "number": "議案第86号",
+          "title": "道路管理に起因する事故による市の義務に属する損害賠償の額の決定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "道路管理に起因する事故による市の義務に属する損害賠償の額の決定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-029",
+          "number": "議案第87号",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "原案同意（総員賛成）",
+          "summary": "人権擁護委員の候補者の推薦に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-030",
+          "number": "議案第88号",
+          "title": "令和8年度鎌倉市一般会計補正予算（第8号）",
+          "result": "原案可決（総員賛成）",
+          "summary": "令和8年度鎌倉市一般会計補正予算（第8号）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-031",
+          "number": "議会議案第7号",
+          "title": "鎌倉市議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+          "result": "原案可決（総員賛成）",
+          "summary": "鎌倉市議会の個人情報の保護に関する条例の一部を改正する条例の制定に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-032",
+          "number": "議会議案第8号",
+          "title": "医療的ケア児等及び重症心身障害者の支援充実を求める意見書の提出について",
+          "result": "原案可決（総員賛成）",
+          "summary": "医療的ケア児等及び重症心身障害者の支援充実を求める意見書の提出に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-033",
+          "number": "議会議案第9号",
+          "title": "ドナーミルクの利用拡大を求める意見書の提出について",
+          "result": "原案可決（総員賛成）",
+          "summary": "ドナーミルクの利用拡大を求める意見書の提出に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-034",
+          "number": "議会議案第10号",
+          "title": "交通事故等による被害を受けた胎児に係る法整備についての意見書の提出について",
+          "result": "原案可決（賛成多数）",
+          "summary": "交通事故等による被害を受けた胎児に係る法整備についての意見書の提出に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-035",
+          "number": "議会議案第11号",
+          "title": "令和8年11月26日付記者発表の内容の事実関係解明に関する調査特別委員会の設置について",
+          "result": "原案可決（賛成多数）",
+          "summary": "2026年11月26日付記者発表の内容について事実関係を解明する調査特別委員会の設置議案。賛成多数で可決。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-036",
+          "number": "陳情第74号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "全議員配付",
+          "summary": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-037",
+          "number": "陳情第75号",
+          "title": "市議会として松尾市長不信任決議を上程願う陳情",
+          "result": "全議員配付",
+          "summary": "市議会として松尾市長不信任決議を上程願う陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-038",
+          "number": "陳情第76号",
+          "title": "市民の陳情受付時に採番願う陳情",
+          "result": "全議員配付",
+          "summary": "市民の陳情受付時に採番願う陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-039",
+          "number": "陳情第77号",
+          "title": "鎌倉ハイランド桜並木の危険木伐採と今後の計画的伐採と植栽についての陳情",
+          "result": "建設常任委員会へ付託（閉会中継続審査）",
+          "summary": "鎌倉ハイランド桜並木の危険木伐採と今後の計画的伐採と植栽についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-040",
+          "number": "陳情第78号",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "全議員配付",
+          "summary": "国に私学助成の拡充を求める意見書の提出を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-041",
+          "number": "陳情第79号",
+          "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "全議員配付",
+          "summary": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-042",
+          "number": "陳情第80号",
+          "title": "陳情第8号を含む27件が審議未了廃案となった際の通知・協議記録を踏まえ、審査結果の通知制度、意思決定記録の保存及び議会の説明責任の明確化を求める陳情",
+          "result": "全議員配付",
+          "summary": "陳情第8号を含む27件が審議未了廃案となった際の通知・協議記録を踏まえ、審査結果の通知制度、意思決定記録の保存及び議会の説明責任の明確化を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-043",
+          "number": "陳情第81号",
+          "title": "陳情第35号の全議員配付と陳情受付拒否報道を踏まえ、受付・委員会付託・全議員配付の判断基準、決定過程の記録保存及び説明責任の明確化を求める陳情",
+          "result": "全議員配付",
+          "summary": "陳情第35号の全議員配付と陳情受付拒否報道を踏まえ、受付・委員会付託・全議員配付の判断基準、決定過程の記録保存及び説明責任の明確化を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-044",
+          "number": "陳情第82号",
+          "title": "聴覚障害者からの合理的配慮の申出への対応を踏まえ、合理的配慮の検証、重要事項の文字情報による通知及び職員研修体制の整備を求める陳情",
+          "result": "全議員配付",
+          "summary": "聴覚障害者からの合理的配慮の申出への対応を踏まえ、合理的配慮の検証、重要事項の文字情報による通知及び職員研修体制の整備を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-045",
+          "number": "陳情第83号",
+          "title": "議会運営委員会における陳情第8号の取扱い及び休憩中の協議と議事進行の関係について事実関係を明らかにし、意思決定過程の記録・公開及び公平性と透明性の確保を求める陳情",
+          "result": "全議員配付",
+          "summary": "議会運営委員会における陳情第8号の取扱い及び休憩中の協議と議事進行の関係について事実関係を明らかにし、意思決定過程の記録・公開及び公平性と透明性の確保を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-046",
+          "number": "陳情第84号",
+          "title": "鎌倉市政における不適切な行政運営及び議会運営の疑義を解明するため、独立した第三者調査委員会並びに地方自治法第100条に基づく調査特別委員会の設置を求める陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉市政における不適切な行政運営及び議会運営の疑義を解明するため、独立した第三者調査委員会並びに地方自治法第100条に基づく調査特別委員会の設置を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-047",
+          "number": "陳情第85号",
+          "title": "陳情配付等基準の変更と審査機会の減少、行政・議会運営の説明責任・情報公開・政治倫理等について検証を求める陳情（公式件名は長文のため要約表記）",
+          "result": "全議員配付",
+          "summary": "陳情配付等基準の変更と審査機会の減少、行政・議会運営の説明責任・情報公開・政治倫理等について検証を求める陳情（公式件名は長文のため要約表記）に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-048",
+          "number": "陳情第86号",
+          "title": "鎌倉市児童発達支援センターあおぞら園における事実関係の再検証、虐待防止体制の改善及び被害児童への支援を求める陳情",
+          "result": "採択（総員賛成）",
+          "summary": "鎌倉市児童発達支援センターあおぞら園における事実関係の再検証、虐待防止体制の改善及び被害児童への支援を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-049",
+          "number": "陳情第87号",
+          "title": "陳情配付基準変更をした真の理由を検証するために調査特別委員会を設置することを求める陳情",
+          "result": "全議員配付",
+          "summary": "陳情配付基準変更をした真の理由を検証するために調査特別委員会を設置することを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-050",
+          "number": "陳情第88号",
+          "title": "「鎌倉市議会自由討議実施要綱」に抵触していた議会運営委員会の審議に関しての検証と再審議を求める陳情",
+          "result": "全議員配付",
+          "summary": "「鎌倉市議会自由討議実施要綱」に抵触していた議会運営委員会の審議に関しての検証と再審議を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-051",
+          "number": "陳情第89号",
+          "title": "中澤克之前議長が鎌倉彫りの額縁を持ち帰ったことについて調査し綱紀粛正を求める陳情",
+          "result": "全議員配付",
+          "summary": "中澤克之前議長が鎌倉彫りの額縁を持ち帰ったことについて調査し綱紀粛正を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-052",
+          "number": "陳情第90号",
+          "title": "長嶋竜弘市議が婚姻届を無断撮影し自身のSNSに掲載した件について調査し個人情報漏洩に該当するかを確認するよう求める陳情",
+          "result": "全議員配付",
+          "summary": "長嶋竜弘市議が婚姻届を無断撮影し自身のSNSに掲載した件について調査し個人情報漏洩に該当するかを確認するよう求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-053",
+          "number": "陳情第91号",
+          "title": "庁舎整備に関して現在地での増改築も含めて再検討することを求める陳情",
+          "result": "不採択（賛成少数）",
+          "summary": "庁舎整備に関して現在地での増改築も含めて再検討することを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-054",
+          "number": "陳情第92号",
+          "title": "陳情の趣旨説明者の座席を変更することを求める陳情",
+          "result": "議会運営委員会へ付託（閉会中継続審査）",
+          "summary": "陳情の趣旨説明者の座席を変更することを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-055",
+          "number": "陳情第93号",
+          "title": "鎌倉市フリースクール等認定施設や通級指導教室、教育支援センター等に通う児童生徒への交通費補助を求める陳情",
+          "result": "教育こども常任委員会へ付託（閉会中継続審査）",
+          "summary": "鎌倉市フリースクール等認定施設や通級指導教室、教育支援センター等に通う児童生徒への交通費補助を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-056",
+          "number": "陳情第94号",
+          "title": "子育て・介護・ダブルケア世帯が短時間利用できる一時預かり体制の拡充を求める陳情",
+          "result": "教育こども常任委員会へ付託（閉会中継続審査）",
+          "summary": "子育て・介護・ダブルケア世帯が短時間利用できる一時預かり体制の拡充を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-057",
+          "number": "陳情第95号",
+          "title": "鎌倉市長記者会見の全編UPを求める陳情",
+          "result": "総務常任委員会へ付託（閉会中継続審査）",
+          "summary": "鎌倉市長記者会見の全編UPを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-058",
+          "number": "陳情第96号",
+          "title": "鎌倉のハイキングコースに山小屋を求める陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉のハイキングコースに山小屋を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-059",
+          "number": "陳情第97号",
+          "title": "鎌倉武道館スリッパ復活を求める陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉武道館スリッパ復活を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-060",
+          "number": "陳情第98号",
+          "title": "ゴミ戸別収集の中止を求める陳情",
+          "result": "観光厚生常任委員会へ付託（閉会中継続審査）",
+          "summary": "ゴミ戸別収集の中止を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-061",
+          "number": "陳情第99号",
+          "title": "熱源を活用するゴミ処理場新設を求める陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "熱源を活用するゴミ処理場新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-062",
+          "number": "陳情第100号",
+          "title": "鎌倉市交通マスタープラン具体性のある明確な数値目標の設定を求める陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉市交通マスタープラン具体性のある明確な数値目標の設定を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-063",
+          "number": "陳情第101号",
+          "title": "交通マスタープランに障害者、人力車、配送者の内容を折込む改訂を求める陳情",
+          "result": "全議員配付",
+          "summary": "交通マスタープランに障害者、人力車、配送者の内容を折込む改訂を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-064",
+          "number": "陳情第102号",
+          "title": "鎌倉市公共交通計画の改訂を求める陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉市公共交通計画の改訂を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-065",
+          "number": "陳情第103号",
+          "title": "自転車活用推進計画の早期導入を求める陳情",
+          "result": "全議員配付",
+          "summary": "自転車活用推進計画の早期導入を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-066",
+          "number": "陳情第104号",
+          "title": "バス停に屋根やベンチの新設を求める陳情",
+          "result": "全議員配付",
+          "summary": "バス停に屋根やベンチの新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-067",
+          "number": "陳情第105号",
+          "title": "自転車駐輪場の詳細計画の作成を求める陳情",
+          "result": "全議員配付",
+          "summary": "自転車駐輪場の詳細計画の作成を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-068",
+          "number": "陳情第106号",
+          "title": "海岸沿い国道134号沿い自転車ピクトグラムについての陳情",
+          "result": "全議員配付",
+          "summary": "海岸沿い国道134号沿い自転車ピクトグラムについての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-069",
+          "number": "陳情第107号",
+          "title": "由比ヶ浜通りに自転車ピクトグラムレーンの設置を求める陳情",
+          "result": "全議員配付",
+          "summary": "由比ヶ浜通りに自転車ピクトグラムレーンの設置を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-070",
+          "number": "陳情第108号",
+          "title": "長谷駅から手広までの道に自転車レーンピクトグラムの新設を求める陳情",
+          "result": "全議員配付",
+          "summary": "長谷駅から手広までの道に自転車レーンピクトグラムの新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-071",
+          "number": "陳情第109号",
+          "title": "腰越国道134号から商店街に自転車レーンピクトグラムの設置を求める陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "腰越国道134号から商店街に自転車レーンピクトグラムの設置を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-072",
+          "number": "陳情第110号",
+          "title": "長谷から極楽寺駅へ国道134号まで自転車レーンピクトグラムを求める陳情",
+          "result": "全議員配付",
+          "summary": "長谷から極楽寺駅へ国道134号まで自転車レーンピクトグラムを求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-073",
+          "number": "陳情第111号",
+          "title": "大船駅脇側道に自転車レーンピクトグラムの新設を求める陳情",
+          "result": "全議員配付",
+          "summary": "大船駅脇側道に自転車レーンピクトグラムの新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-074",
+          "number": "陳情第112号",
+          "title": "大船から手広経由江の島に自転車レーンピクトグラムの設置を求める陳情",
+          "result": "全議員配付",
+          "summary": "大船から手広経由江の島に自転車レーンピクトグラムの設置を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-075",
+          "number": "陳情第113号",
+          "title": "北鎌倉駅から一直線の東海道線の踏切までの自転車レーンピクトグラム整備を求める陳情",
+          "result": "全議員配付",
+          "summary": "北鎌倉駅から一直線の東海道線の踏切までの自転車レーンピクトグラム整備を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-076",
+          "number": "陳情第114号",
+          "title": "鎌倉女子大学（岩瀬）（交差点）から北鎌倉横須賀線の踏切までの道 自転車レーンピクトグラム新設を求める陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉女子大学（岩瀬）（交差点）から北鎌倉横須賀線の踏切までの道 自転車レーンピクトグラム新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-077",
+          "number": "陳情第115号",
+          "title": "村岡新駅計画廃止を求める陳情",
+          "result": "全議員配付",
+          "summary": "村岡新駅計画廃止を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-078",
+          "number": "陳情第116号",
+          "title": "御成通り、小町通りに公共お手洗いの新設を求める陳情",
+          "result": "観光厚生常任委員会へ付託（閉会中継続審査）",
+          "summary": "御成通り、小町通りに公共お手洗いの新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-079",
+          "number": "陳情第117号",
+          "title": "北鎌倉駅近すぐ外部にお手洗い設置を求める陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "北鎌倉駅近すぐ外部にお手洗い設置を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-080",
+          "number": "陳情第118号",
+          "title": "野村跡地にマウンテンバイクコースハイキングコースフィールドアスレチック施設の環境整備を求める陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "野村跡地にマウンテンバイクコースハイキングコースフィールドアスレチック施設の環境整備を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-081",
+          "number": "陳情第119号",
+          "title": "大船駅西口観音側にお手洗い新設を求める陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "大船駅西口観音側にお手洗い新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-082",
+          "number": "陳情第120号",
+          "title": "柏尾川沿いに自転車サイクリングロードの新設を求める陳情",
+          "result": "全議員配付",
+          "summary": "柏尾川沿いに自転車サイクリングロードの新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-083",
+          "number": "陳情第121号",
+          "title": "国道134号海岸沿いに自転車専用道路の新設を求める陳情",
+          "result": "全議員配付",
+          "summary": "国道134号海岸沿いに自転車専用道路の新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-084",
+          "number": "陳情第122号",
+          "title": "北鎌倉駅の北口新設を求める陳情",
+          "result": "全議員配付",
+          "summary": "北鎌倉駅の北口新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-085",
+          "number": "陳情第123号",
+          "title": "御成通り、小町通り、大船商店街入口出口に金属性オートポール設置を求める陳情",
+          "result": "全議員配付",
+          "summary": "御成通り、小町通り、大船商店街入口出口に金属性オートポール設置を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-086",
+          "number": "陳情第124号",
+          "title": "北鎌倉ずい道の現状のままに近い形で早期通行を再開するよう求める陳情",
+          "result": "全議員配付",
+          "summary": "北鎌倉ずい道の現状のままに近い形で早期通行を再開するよう求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-087",
+          "number": "陳情第125号",
+          "title": "ICT教育についての陳情",
+          "result": "全議員配付",
+          "summary": "ICT教育についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-088",
+          "number": "陳情第126号",
+          "title": "大倉幕府跡地を買い戻し資料館の新設を求める陳情",
+          "result": "不採択（挙手なし）",
+          "summary": "大倉幕府跡地を買い戻し資料館の新設を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-089",
+          "number": "陳情第127号",
+          "title": "陳情の趣旨説明インターネット配信を廃止について撤回を求める陳情",
+          "result": "全議員配付",
+          "summary": "陳情の趣旨説明インターネット配信を廃止について撤回を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-090",
+          "number": "陳情第128号",
+          "title": "鎌倉市議の一般質問の仕方についての陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉市議の一般質問の仕方についての陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-091",
+          "number": "陳情第129号",
+          "title": "鎌倉文学館旧前田邸、強行採決の撤回を求める陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉文学館旧前田邸、強行採決の撤回を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-092",
+          "number": "陳情第130号",
+          "title": "鎌倉駅構内のお手洗い増床を求める陳情",
+          "result": "全議員配付",
+          "summary": "鎌倉駅構内のお手洗い増床を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-093",
+          "number": "陳情第131号",
+          "title": "稲村ケ崎海岸の砂浜復活を求める陳情",
+          "result": "全議員配付",
+          "summary": "稲村ケ崎海岸の砂浜復活を求める陳情に関する案件。公式会期ページの件名と議決結果に基づく要約で、詳細は公式資料で確認が必要。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+        },
+        {
+          "id": "2026-12-regular4-094",
+          "number": "報告第17号",
+          "title": "道路管理に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "道路管理事故損害賠償179,253円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/r081112_ankenlist.pdf"
+        },
+        {
+          "id": "2026-12-regular4-095",
+          "number": "報告第18号",
+          "title": "道路管理に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "道路管理事故損害賠償921,388円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/r081112_ankenlist.pdf"
+        },
+        {
+          "id": "2026-12-regular4-096",
+          "number": "報告第19号",
+          "title": "道路管理に起因する事故による市の義務に属する損害賠償の額の決定に係る専決処分の報告について",
+          "result": "報告（議決なし）",
+          "summary": "道路管理事故損害賠償124,388円の専決処分報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/r081112_ankenlist.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html",
+        "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/r081112_ankenlist.pdf"
+      ],
+      "questions": []
+    },
+    {
+      "id": "2027-02-regular1",
+      "name": "令和9年2月定例会（開催予定）",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "開催予定としてのみ触れ、資料は入れていません。公式日程が公表され次第、毎週の更新確認で反映します。",
+      "bills": [],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.kamakura.kanagawa.jp/gikai/index.html"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "name": "中村聡一郎",
+      "role": "議員",
+      "faction": "自民党・無所属の会",
+      "note": "会派代表"
+    },
+    {
+      "name": "藤本あさこ",
+      "role": "議員",
+      "faction": "自民党・無所属の会",
+      "note": "2月定例会時点は無所属"
+    },
+    {
+      "name": "志田一宏",
+      "role": "議員",
+      "faction": "自民党・無所属の会"
+    },
+    {
+      "name": "森功一",
+      "role": "副議長",
+      "faction": "自民党・無所属の会",
+      "note": "第77代副議長（2026年8月20日〜）"
+    },
+    {
+      "name": "池田実",
+      "role": "議員",
+      "faction": "自民党・無所属の会"
+    },
+    {
+      "name": "大石香",
+      "role": "議員",
+      "faction": "鎌倉前進の会",
+      "note": "会派代表"
+    },
+    {
+      "name": "上野学",
+      "role": "議員",
+      "faction": "鎌倉前進の会",
+      "note": "監査委員（2026年8月21日〜）"
+    },
+    {
+      "name": "加藤千華",
+      "role": "議員",
+      "faction": "鎌倉前進の会"
+    },
+    {
+      "name": "岡崎修也",
+      "role": "議員",
+      "faction": "鎌倉前進の会"
+    },
+    {
+      "name": "岸本都美代",
+      "role": "議員",
+      "faction": "公明党鎌倉市議会議員団"
+    },
+    {
+      "name": "水上武史",
+      "role": "議員",
+      "faction": "公明党鎌倉市議会議員団"
+    },
+    {
+      "name": "児玉文彦",
+      "role": "議員",
+      "faction": "公明党鎌倉市議会議員団",
+      "note": "第75代副議長（2025年5月22日〜2026年6月3日）"
+    },
+    {
+      "name": "小野田康成",
+      "role": "議員",
+      "faction": "夢みらい鎌倉",
+      "note": "会派代表"
+    },
+    {
+      "name": "前川綾子",
+      "role": "議員",
+      "faction": "夢みらい鎌倉"
+    },
+    {
+      "name": "日向慎吾",
+      "role": "議長",
+      "faction": "夢みらい鎌倉",
+      "note": "第76代副議長（2026年6月3日〜8月20日）を経て第71代議長（2026年8月20日〜）"
+    },
+    {
+      "name": "長嶋竜弘",
+      "role": "議員",
+      "faction": "公正と法",
+      "note": "会派代表"
+    },
+    {
+      "name": "津野てるひさ",
+      "role": "議員",
+      "faction": "公正と法"
+    },
+    {
+      "name": "中澤克之",
+      "role": "議員",
+      "faction": "公正と法",
+      "note": "前議長（2026年8月20日辞職）"
+    },
+    {
+      "name": "吉岡和江",
+      "role": "議員",
+      "faction": "日本共産党鎌倉市議会議員団",
+      "note": "会派代表"
+    },
+    {
+      "name": "武野裕子",
+      "role": "議員",
+      "faction": "日本共産党鎌倉市議会議員団"
+    },
+    {
+      "name": "岡田かずのり",
+      "role": "議員",
+      "faction": "立憲民主党鎌倉市議会議員団",
+      "note": "会派代表"
+    },
+    {
+      "name": "中村てつや",
+      "role": "議員",
+      "faction": "立憲民主党鎌倉市議会議員団"
+    },
+    {
+      "name": "細川まなか",
+      "role": "議員",
+      "faction": "無所属"
+    },
+    {
+      "name": "重黒木優平",
+      "role": "議員",
+      "faction": "無所属",
+      "note": "6月定例会時点は公正と法"
+    },
+    {
+      "name": "松中健治",
+      "role": "議員",
+      "faction": "無所属"
+    }
+  ],
+  "memberNote": "定数26名、現員25名（2026年12月21日に公式議員ページで確認）。任期は2025年5月15日〜2029年5月14日。会派所属は年内に変動がある（重黒木優平議員は6月時点「公正と法」から現在「無所属」、藤本あさこ議員は2月時点無所属から現在「自民党・無所属の会」）。質問データの会派は当該会期時点の表記。12月定例会の一般質問は12月2〜8日に実施されたが、公式通告PDFを取得できず質問者・テーマ・人数は未収録（議会だより次号・会議録での補完が必要）。9月定例会は通告項目のみで答弁要旨は未収録。 議長は日向慎吾議員、副議長は森功一議員です（いずれも2026年8月20日就任）。",
+  "sources": [
+    {
+      "label": "令和8年1月臨時会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/20260113.html"
+    },
+    {
+      "label": "令和8年1月臨時会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/20260109.html"
+    },
+    {
+      "label": "令和8年1月臨時会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/273.pdf"
+    },
+    {
+      "label": "令和8年2月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/20260203.html"
+    },
+    {
+      "label": "令和8年2月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/2_1_shiryou0.pdf"
+    },
+    {
+      "label": "令和8年6月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/20260527.html"
+    },
+    {
+      "label": "令和8年6月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/274.pdf"
+    },
+    {
+      "label": "令和8年6月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/20260525001.pdf"
+    },
+    {
+      "label": "令和8年6月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/rekidaifukugichou.html"
+    },
+    {
+      "label": "令和8年8月臨時会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/20260820.html"
+    },
+    {
+      "label": "令和8年8月臨時会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/gityofukugityou.html"
+    },
+    {
+      "label": "令和8年8月臨時会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/anken0808.pdf"
+    },
+    {
+      "label": "令和8年8月臨時会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/tayori/documents/275.pdf"
+    },
+    {
+      "label": "令和8年9月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/202609gikai.html"
+    },
+    {
+      "label": "令和8年9月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/1_1_r8_ankenlist.pdf"
+    },
+    {
+      "label": "令和8年12月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/202612nittei.html"
+    },
+    {
+      "label": "令和8年12月定例会（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/kisya/data/2026/documents/r081112_ankenlist.pdf"
+    },
+    {
+      "label": "鎌倉市議会議員名簿（公式）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/shigikaigiin.html"
+    },
+    {
+      "label": "2月定例会一般質問通告（公式PDF）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260203shitumonhyou.pdf"
+    },
+    {
+      "label": "2月定例会代表質問一覧（公式PDF）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210daihyoushitumonn.pdf"
+    },
+    {
+      "label": "2月定例会総括質問一覧（公式PDF）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20260210soukatushitumon.pdf"
+    },
+    {
+      "label": "9月定例会一般質問通告（公式PDF）",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/documents/ippannsitumon.pdf"
+    }
+  ]
+}
